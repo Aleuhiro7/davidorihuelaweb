@@ -193,6 +193,9 @@ picture.about__photo { display: block; overflow: hidden; background: var(--panel
 
 .pay { margin: -.5rem 0 1.75rem; }
 .pay .offer__label { margin-bottom: .8rem; }
+.pay__price { color: var(--muted); font-size: 1.1rem; margin-bottom: 1.25rem; }
+.pay__price b { font-family: var(--display); font-weight: 400; font-size: clamp(2.8rem, 8vw, 3.6rem); line-height: 1; color: var(--accent); margin-right: .25rem; }
+.pay__list span b { color: var(--accent); font-weight: 600; font-size: 1.05rem; }
 .pay__list { list-style: none; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .5rem; }
 .pay__list li { border: 1px solid var(--line); border-radius: 12px; padding: .7rem .3rem; text-align: center; background: var(--ink); display: grid; gap: .15rem; }
 .pay__list strong { font-family: var(--display); font-weight: 400; text-transform: uppercase; font-size: clamp(.9rem, 3.6vw, 1.15rem); letter-spacing: .02em; color: var(--text); }
