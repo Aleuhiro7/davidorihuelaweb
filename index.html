@@ -29,7 +29,6 @@
   <meta name="application-name" content="David Orihuela">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <link rel="manifest" href="manifest.webmanifest">
-  <link rel="preload" as="image" href="evolucion.webp" type="image/webp">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -76,7 +75,20 @@
             <p class="media__note"><span class="mono">Mi evolución</span></p>
             <a href="#contacto" class="player" data-open-form aria-label="Reserva tu valoración gratuita por WhatsApp">
               <div class="player__screen">
-                <div class="slides"><div class="strip" role="img" aria-label="Evolución de David en 3 fotos, de la primera a la más reciente"></div></div>
+                <div class="trio">
+                  <picture>
+                    <source srcset="evolucion-2.webp" type="image/webp">
+                    <img src="evolucion-2.jpg" alt="Evolución de David, foto 1 de 3" width="530" height="1000" fetchpriority="high" decoding="async">
+                  </picture>
+                  <picture>
+                    <source srcset="evolucion-3.webp" type="image/webp">
+                    <img src="evolucion-3.jpg" alt="Evolución de David, foto 2 de 3" width="530" height="1000" decoding="async">
+                  </picture>
+                  <picture>
+                    <source srcset="evolucion-4.webp" type="image/webp">
+                    <img src="evolucion-4.jpg" alt="Evolución de David, foto 3 de 3" width="530" height="1000" decoding="async">
+                  </picture>
+                </div>
                 <span class="player__big"><svg><use href="#tri"/></svg></span>
               </div>
               <div class="player__controls mono">

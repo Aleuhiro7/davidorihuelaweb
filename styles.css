@@ -83,10 +83,14 @@ body::before { content: ""; position: fixed; inset: 0; pointer-events: none; z-i
 .player:hover { transform: rotate(0); }
 .player__screen { aspect-ratio: 16 / 11; position: relative; display: grid; place-items: center;
   background: radial-gradient(circle at 75% 80%, rgba(62,230,176,.16), transparent 55%), repeating-linear-gradient(135deg, #0f1522 0 14px, #111827 14px 28px); }
-.slides { position: absolute; inset: 0; overflow: hidden; }
-.strip { position: absolute; top: 0; bottom: 0; left: 0; width: 400%; will-change: transform;
-  background: url("evolucion.jpg") 0 0 / auto 100% repeat-x;
-  background-image: image-set(url("evolucion.webp") type("image/webp"), url("evolucion.jpg") type("image/jpeg")); background-size: auto 100%; background-repeat: repeat-x; }
+.trio { position: absolute; inset: 0; overflow: hidden; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); grid-template-rows: 100%; gap: 6px; background: var(--panel); }
+.trio picture, .trio img { display: block; width: 100%; height: 100%; min-width: 0; }
+.trio img { object-fit: cover; object-position: 50% 12%; }
+@media (min-width: 901px) {
+  /* En pantallas anchas, las fotos en su proporción natural y centradas */
+  .trio { grid-template-columns: repeat(3, auto); justify-content: center; gap: 10px; background: transparent; }
+  .trio picture { width: auto; height: 100%; aspect-ratio: 530 / 1000; }
+}
 .player { --loop: 10.5s; }
 .player__tag { position: absolute; left: 14px; top: 14px; color: var(--muted); border: 1px solid var(--line); padding: .25rem .55rem; border-radius: 6px; background: rgba(7,9,15,.6); }
 .player__big { position: absolute; right: 16px; bottom: 16px; width: 60px; height: 60px; backdrop-filter: blur(4px); border-radius: 50%; background: rgba(7,9,15,.55); border: 2px solid var(--text); display: grid; place-items: center; transition: background .2s, border-color .2s; }
@@ -316,7 +320,7 @@ body.no-scroll { overflow: hidden; }
   .hero__media { grid-area: media; margin-top: clamp(1.5rem, 3vw, 2.25rem); }
   .media__note { font-size: 1rem; }
   .player, .player:hover { transform: none; }
-  .player__screen { aspect-ratio: auto; height: clamp(260px, 44vh, 460px); }
+  .player__screen { aspect-ratio: auto; height: clamp(300px, 54vh, 560px); }
   .hero .counter { grid-area: counter; margin-top: 1.5rem; padding-top: 1rem; align-self: center; }
   .hero .playcta { grid-area: cta; justify-self: end; margin-top: 1.5rem; }
 
