@@ -14,9 +14,9 @@ setInterval(tick, 1000);
 // Carrusel infinito: una tira con las 6 fotos que se repite sin fin
 const screen = document.querySelector(".player__screen");
 const strip = document.querySelector(".strip");
-const STRIP_RATIO = 2710 / 1000; // ancho / alto de la tira (5 fotos + separaciones)
+const STRIP_RATIO = 1626 / 1000; // ancho / alto de la tira (3 fotos + separaciones)
 const PHOTO_RATIO = 530 / 1000;  // ancho / alto de cada foto
-const LOOP_MS = 17500;           // 5 fotos x 3,5 s
+const LOOP_MS = 10500;           // 3 fotos x 3,5 s
 const reduceMotion = matchMedia("(prefers-reduced-motion: reduce)").matches;
 let stripAnim;
 const setupStrip = () => {
