@@ -113,7 +113,7 @@ body::before { content: ""; position: fixed; inset: 0; pointer-events: none; z-i
 
 /* ---------- Cinta ---------- */
 .tape { background: var(--accent); color: var(--accent-ink); overflow: hidden; transform: rotate(-1.5deg); margin: 1rem -2vw; padding: .85rem 0; }
-.tape__track { display: flex; align-items: center; gap: 2rem; width: max-content; animation: tape 26s linear infinite; }
+.tape__track { display: flex; align-items: center; gap: 2rem; width: max-content; animation: tape 14s linear infinite; }
 .tape span { font-family: var(--display); font-size: clamp(1.6rem, 3.5vw, 2.6rem); text-transform: uppercase; line-height: 1; }
 .tape i { width: 14px; height: 16px; background: currentColor; clip-path: polygon(0 0, 100% 50%, 0 100%); flex: none; }
 @keyframes tape { to { transform: translateX(-50%); } }
