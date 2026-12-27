@@ -461,8 +461,9 @@ mark, .lead em, .tagline, .pillars__num, .pay__list span b, .offer__label, .spec
 
 /* Móvil: la cinta de palabras asoma ya en la primera pantalla */
 @media (max-width: 900px) {
-  .hero { min-height: calc(100svh - 150px); align-content: end; padding-top: 1.5rem; padding-bottom: 1.25rem; }
+  .hero { min-height: calc(100svh - 150px); align-content: end; padding-top: 1.5rem; padding-bottom: .25rem; }
+  .hero + .tape { margin-top: .25rem; }
   .hero .lead { margin-bottom: 0; }
   .hero .counter { margin-top: clamp(1.5rem, 7svh, 4rem); }
-  .hero .playcta { margin-top: clamp(1.25rem, 5svh, 3rem); }
+  .hero .playcta { margin-top: clamp(1.75rem, 7svh, 3.5rem); }
 }
