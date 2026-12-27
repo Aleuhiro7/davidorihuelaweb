@@ -419,7 +419,8 @@ mark, .lead em, .tagline, .pillars__num, .pay__list span b, .offer__label, .spec
   background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
 .stats span { display: block; margin-top: .3rem; color: var(--muted); font-size: .85rem; line-height: 1.3; }
 @media (min-width: 901px) {
-  .about { grid-template-rows: auto auto auto 1fr auto; grid-template-areas: "photo chapter" "photo title" "photo intro" "photo stats" "spec spec"; }
+  .about { grid-template-rows: auto auto auto 1fr auto; grid-template-areas: "photo chapter" "photo title" "photo intro" "photo stats" "evo evo" "spec spec"; grid-template-rows: auto auto auto 1fr auto auto; }
+  .about .evo { grid-area: evo; }
   .about .stats { grid-area: stats; align-self: start; }
 }
 
@@ -434,7 +435,7 @@ mark, .lead em, .tagline, .pillars__num, .pay__list span b, .offer__label, .spec
 }
 
 /* ===== Mi evolución, debajo de «Hola, soy David» ===== */
-.evo { margin-top: clamp(2.5rem, 6vw, 4rem); }
+.evo { margin: clamp(2rem, 5vw, 3.5rem) 0 clamp(1.5rem, 4vw, 2.5rem); }
 .evo .media__note { margin-bottom: .9rem; }
 /* La portada, ahora sin fotos, ocupa casi toda la pantalla para lucir el vídeo */
 .hero { min-height: min(86svh, 820px); display: grid; align-content: center; }
