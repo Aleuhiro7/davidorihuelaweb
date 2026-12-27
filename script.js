@@ -84,3 +84,45 @@ document.querySelectorAll(".js-booking").forEach((form) => {
     msg.classList.add("ok");
   });
 });
+
+// Texto que aparece palabra a palabra (portada y filosofía)
+{
+  const wrapWords = (el) => {
+    [...el.childNodes].forEach((n) => {
+      if (n.nodeType === 3) {
+        const parts = n.textContent.split(/(\s+)/);
+        const frag = document.createDocumentFragment();
+        parts.forEach((p) => {
+          if (!p) return;
+          if (/^\s+$/.test(p)) { frag.appendChild(document.createTextNode(p)); return; }
+          const s = document.createElement("span"); s.className = "w"; s.textContent = p; frag.appendChild(s);
+        });
+        n.replaceWith(frag);
+      } else if (n.nodeType === 1) {
+        if (n.tagName.toLowerCase() === "svg") { const s = document.createElement("span"); s.className = "w"; n.replaceWith(s); s.appendChild(n); }
+        else wrapWords(n);
+      }
+    });
+  };
+  const titles = document.querySelectorAll(".js-words");
+  titles.forEach((t) => { wrapWords(t); t.querySelectorAll(".w").forEach((w, i) => { w.style.transitionDelay = (0.12 + i * 0.14) + "s"; }); });
+  const show = (t) => requestAnimationFrame(() => t.classList.add("on"));
+  if ("IntersectionObserver" in window) {
+    const wio = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { show(e.target); wio.unobserve(e.target); } }), { threshold: 0.3 });
+    titles.forEach((t) => wio.observe(t));
+  } else titles.forEach(show);
+}
+
+// Números que cuentan solos al llegar a ellos
+{
+  const nums = document.querySelectorAll("[data-count]");
+  const run = (el) => {
+    const to = +el.dataset.count, pre = el.dataset.pre || "", suf = el.dataset.suf || "", t0 = performance.now();
+    const step = (t) => { const k = Math.min((t - t0) / 1400, 1); el.textContent = pre + Math.round(to * (1 - (1 - k) ** 3)) + suf; if (k < 1) requestAnimationFrame(step); };
+    requestAnimationFrame(step);
+  };
+  if ("IntersectionObserver" in window && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    const nio = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { run(e.target); nio.unobserve(e.target); } }), { threshold: 0.6 });
+    nums.forEach((n) => nio.observe(n));
+  }
+}

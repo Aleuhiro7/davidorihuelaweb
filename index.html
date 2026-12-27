@@ -29,9 +29,10 @@
   <meta name="application-name" content="David Orihuela">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <link rel="manifest" href="manifest.webmanifest">
-  <link rel="stylesheet" href="styles.css?v=20261227">
+  <link rel="stylesheet" href="styles.css?v=20261227b">
 </head>
 <body>
+  <div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
 
   <!-- Símbolos reutilizables: logo y triángulo de play -->
   <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -60,11 +61,17 @@
 
     <!-- HERO -->
     <section class="hero">
+      <div class="hero__video" aria-hidden="true">
+        <video autoplay muted loop playsinline preload="auto" poster="hero-poster.jpg">
+          <source src="hero.webm" type="video/webm">
+          <source src="hero.mp4" type="video/mp4">
+        </video>
+      </div>
       <div class="wrap">
         <div class="hero__grid">
           <div class="hero__copy">
             <p class="mono kicker">Entrenador personal online <span>/</span> Sesión 001</p>
-            <h1 class="mega">
+            <h1 class="mega js-words">
               <span class="mega__line">Dale</span>
               <span class="mega__line">al <svg class="mega__tri" aria-hidden="true"><use href="#tri"/></svg>play.</span>
             </h1>
@@ -125,7 +132,7 @@
     <section class="block" id="filosofia">
       <div class="wrap">
         <p class="mono chapter"><span>01</span> Mi filosofía</p>
-        <h2 class="statement">Entrena <mark>hoy</mark> para vivir mejor <mark>mañana.</mark></h2>
+        <h2 class="statement js-words">Entrena <mark>hoy</mark> para vivir mejor <mark>mañana.</mark></h2>
 
         <div class="timeline" aria-hidden="true">
           <span class="mono">Hoy</span>
@@ -152,6 +159,11 @@
           <p class="mono chapter"><span>02</span> Quién te guía</p>
           <h2 class="title">Hola, soy David.</h2>
           <p class="about__intro">Soy entrenador personal y mi trabajo es ayudarte a sentirte bien con tu cuerpo. Da igual tu edad o tu punto de partida: diseño tu entrenamiento a tu medida, te acompaño de cerca y te enseño a crear hábitos saludables que de verdad puedas mantener a lo largo del tiempo.</p>
+          <ul class="stats">
+            <li><strong data-count="100" data-suf="%">100%</strong><span>online</span></li>
+            <li><strong data-count="24" data-pre="&lt;" data-suf="h">&lt;24h</strong><span>en responder</span></li>
+            <li><strong data-count="1">1</strong><span>plan, todo incluido</span></li>
+          </ul>
           <dl class="spec">
             <div><dt class="mono">Formación</dt><dd>Entrenador personal e instructor de fitness.</dd></div>
             <div><dt class="mono">Especialidad</dt><dd>Pérdida de grasa, recomposición corporal y desarrollo muscular.</dd></div>
@@ -337,6 +349,6 @@
     </div>
   </footer>
 
-  <script src="script.js?v=20261225" defer></script>
+  <script src="script.js?v=20261227" defer></script>
 </body>
 </html>
