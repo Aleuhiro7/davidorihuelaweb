@@ -308,13 +308,12 @@ body.no-scroll { overflow: hidden; }
 @media (min-width: 901px) {
   /* ---- Portada: titular arriba y la evolución a todo lo ancho ---- */
   .hero { padding: clamp(1.5rem, 3vw, 2.5rem) 0 2.5rem; }
-  .hero .wrap { display: grid; grid-template-columns: 1.25fr 1fr; grid-template-areas: "kicker kicker" "title lead" "media media" "counter cta"; column-gap: clamp(2rem, 5vw, 5rem); align-items: end; }
+  .hero .wrap { display: grid; grid-template-columns: 1.25fr 1fr; grid-template-areas: "kicker kicker" "title lead" "counter cta"; column-gap: clamp(2rem, 5vw, 5rem); align-items: end; }
   .hero__grid, .hero__copy { display: contents; }
   .hero .kicker { grid-area: kicker; }
   .hero .mega { grid-area: title; font-size: clamp(4rem, 7.4vw, 7.8rem); margin: .4rem 0 0; white-space: nowrap; }
   .hero .mega__line { display: inline; }
   .hero .lead { grid-area: lead; font-size: clamp(1.05rem, 1.35vw, 1.25rem); padding-bottom: .5rem; }
-  .hero__media { grid-area: media; margin-top: clamp(1.5rem, 3vw, 2.25rem); }
   .media__note { font-size: 1rem; }
   .player, .player:hover { transform: none; }
   .hero .counter { grid-area: counter; margin-top: 1.5rem; padding-top: 1rem; align-self: center; }
@@ -433,3 +432,9 @@ mark, .lead em, .tagline, .pillars__num, .pay__list span b, .offer__label, .spec
   .hero__video video { display: none; }
   .js-words .w { opacity: 1; transform: none; transition: none; }
 }
+
+/* ===== Mi evolución, debajo de «Hola, soy David» ===== */
+.evo { margin-top: clamp(2.5rem, 6vw, 4rem); }
+.evo .media__note { margin-bottom: .9rem; }
+/* La portada, ahora sin fotos, ocupa casi toda la pantalla para lucir el vídeo */
+.hero { min-height: min(86svh, 820px); display: grid; align-content: center; }
