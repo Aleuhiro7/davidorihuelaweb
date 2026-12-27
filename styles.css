@@ -442,14 +442,14 @@ mark, .lead em, .tagline, .pillars__num, .pay__list span b, .offer__label, .spec
 
 /* Móvil: la foto translúcida de «Hola, soy David» se ve entera, sin cortar */
 @media (max-width: 900px) {
-  #sobre-mi::before { background-size: 160% auto; background-repeat: no-repeat; background-position: 28% calc(24% + 36px); opacity: .6; filter: contrast(1.1) saturate(1.1);
+  #sobre-mi::before { background-image: url("david-fondo.jpg"); background-size: 160% auto; background-repeat: no-repeat; background-position: 28% calc(24% + 36px); opacity: .72; filter: contrast(1.12) saturate(1.1);
     background-size: 160% 151vw;
     -webkit-mask-image: radial-gradient(ellipse 50% 50% at 50% 50%, #000 55%, transparent 100%); mask-image: radial-gradient(ellipse 50% 50% at 50% 50%, #000 55%, transparent 100%);
     -webkit-mask-size: 160% 151vw; mask-size: 160% 151vw; -webkit-mask-position: 28% calc(24% + 36px); mask-position: 28% calc(24% + 36px); -webkit-mask-repeat: no-repeat; mask-repeat: no-repeat; }
 }
 
 /* Texto de la presentación algo más claro para que se lea bien sobre la foto */
-#sobre-mi .about__intro { color: #c9d0dc; text-shadow: 0 1px 8px rgba(7,9,15,.6); }
+#sobre-mi .about__intro { color: #dfe4ec; text-shadow: 0 1px 3px rgba(7,9,15,.9), 0 0 14px rgba(7,9,15,.7); }
 
 /* Cifras de «Hola, soy David»: sin cajas, separadas por líneas (Bebas Neue) */
 .stats { gap: 0; }
