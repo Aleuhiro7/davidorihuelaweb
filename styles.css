@@ -369,3 +369,21 @@ body.no-scroll { overflow: hidden; }
   .player__big { width: 40px; height: 40px; right: 8px; bottom: 8px; border-width: 1.5px; }
   .player__big svg { width: 12px; height: 15px; margin-left: 3px; }
 }
+
+/* ===== Colores del logo en degradado ===== */
+:root { --accent: #1fb0c8; --accent-ink: #04131a; --grad: linear-gradient(100deg, #4f7fe0 0%, #1fb0c8 55%, #2dbf8a 100%); }
+.btn, .tape, .band, .chapter span, .media__note .mono, .playcta__circle, .scrub__fill, .scrub__fill::after,
+#filosofia .tagline, .player__track i::after, .detox__list li::before { background: var(--grad); }
+.btn, .tape, .band, .chapter span, .media__note .mono, .playcta__circle, #filosofia .tagline { color: #fff; }
+.btn .btn__tri, .playcta__circle svg { color: #fff; }
+.band p { color: rgba(255,255,255,.85); }
+.btn--dark { background: var(--ink); }
+mark, .lead em, .tagline, .pillars__num, .pay__list span b, .offer__label, .spec dt, .detox__tag, .brand__name small, .counter b {
+  background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
+#filosofia .tagline { -webkit-background-clip: border-box; background-clip: border-box; color: #fff; }
+.pillars__num { -webkit-text-stroke: 0; }
+.offer__card, .booking .form { border-color: transparent; background: linear-gradient(var(--card), var(--card)) padding-box, var(--grad) border-box; border: 1px solid transparent; }
+.detox__list li { border-left: 1px solid var(--line); position: relative; overflow: hidden; }
+.detox__list li::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 3px; }
+.mega__tri { color: #1fb0c8; }
+.hero { background: radial-gradient(ellipse 50% 45% at 80% 35%, rgba(79,127,224,.12), transparent), radial-gradient(ellipse 40% 40% at 10% 90%, rgba(45,191,138,.08), transparent); }
