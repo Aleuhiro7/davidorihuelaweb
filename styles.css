@@ -242,7 +242,7 @@ picture.about__photo { display: block; overflow: hidden; background: var(--panel
 body.no-scroll { overflow: hidden; }
 
 /* Pie */
-.foot { border-top: 1px solid var(--line); padding: 2rem 0; }
+.foot { border-top: 1px solid rgba(31,40,56,.6); padding: 2rem 0; }
 .foot__inner { display: flex; justify-content: space-between; align-items: center; gap: 1rem; flex-wrap: wrap; }
 .foot p { color: var(--muted); }
 
@@ -390,11 +390,11 @@ mark, .lead em, .tagline, .pillars__num, .pay__list span b, .offer__label, .spec
 
 
 /* ===== Vídeo de fondo en la portada ===== */
-.hero { overflow: hidden; isolation: isolate; }
-.hero__video { position: absolute; inset: 0; z-index: -1; pointer-events: none; }
+.hero { overflow: hidden; isolation: isolate; background: none; }
+.hero__video { position: absolute; inset: 0; z-index: -1; pointer-events: none; -webkit-mask-image: linear-gradient(180deg, #000 55%, transparent 100%); mask-image: linear-gradient(180deg, #000 55%, transparent 100%); }
 .hero__video video { width: 100%; height: 100%; object-fit: cover; object-position: 38% 40%; filter: blur(1.5px) saturate(1.05); transform: scale(1.04); opacity: .75; }
 .hero__video::after { content: ""; position: absolute; inset: 0;
-  background: linear-gradient(180deg, rgba(7,9,15,.45) 0%, rgba(7,9,15,.68) 55%, rgba(7,9,15,.96) 100%), radial-gradient(ellipse 60% 50% at 80% 30%, rgba(79,127,224,.18), transparent); }
+  background: linear-gradient(180deg, rgba(7,9,15,.45) 0%, rgba(7,9,15,.62) 100%), radial-gradient(ellipse 60% 50% at 80% 30%, rgba(79,127,224,.18), transparent); }
 
 /* ===== Fondo vivo (aurora) con los colores del logo ===== */
 .aurora { position: fixed; inset: 0; z-index: -2; pointer-events: none; overflow: hidden; }
@@ -405,13 +405,13 @@ mark, .lead em, .tagline, .pillars__num, .pay__list span b, .offer__label, .spec
 @keyframes au1 { to { transform: translate(30vw, 25vh) scale(1.1); } }
 @keyframes au2 { to { transform: translate(-35vw, 20vh) scale(.9); } }
 @keyframes au3 { to { transform: translate(-20vw, -35vh) scale(1.15); } }
-.block--panel { background: rgba(13,18,28,.72); }
+.block--panel { background: transparent; border-block: 0; }
 
 /* ===== Foto difuminada detrás de «Hola, soy David» ===== */
 #sobre-mi { position: relative; overflow: hidden; isolation: isolate; }
-#sobre-mi::before { content: ""; position: absolute; inset: -8%; z-index: -1;
-  background: url("david-sobre-mi.jpg") center / cover; filter: blur(42px) brightness(.28) saturate(1.3); }
-#sobre-mi::after { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(180deg, rgba(7,9,15,.35), rgba(7,9,15,.6)); }
+#sobre-mi::before { content: ""; position: absolute; inset: 0; z-index: -1;
+  background: url("david-sobre-mi.jpg") center 35% / cover; filter: blur(3px) saturate(1.05); opacity: .22;
+  -webkit-mask-image: linear-gradient(180deg, transparent 0%, #000 22%, #000 78%, transparent 100%); mask-image: linear-gradient(180deg, transparent 0%, #000 22%, #000 78%, transparent 100%); }
 
 /* ===== Números que cuentan solos ===== */
 .stats { list-style: none; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .75rem; margin: 1.5rem 0 0; padding: 0; }
