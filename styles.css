@@ -467,3 +467,6 @@ mark, .lead em, .tagline, .pillars__num, .pay__list span b, .offer__label, .spec
   .hero .counter, .hero .playcta { margin-top: 0; }
   .hero + .tape { margin-top: .25rem; }
 }
+
+/* «Hola, soy David»: solo la foto de fondo, sin la nube de colores detrás */
+#sobre-mi { background: linear-gradient(180deg, transparent 0, var(--ink) 240px, var(--ink) calc(100% - 240px), transparent 100%); }
