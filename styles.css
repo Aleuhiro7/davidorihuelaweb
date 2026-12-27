@@ -458,3 +458,8 @@ mark, .lead em, .tagline, .pillars__num, .pay__list span b, .offer__label, .spec
 .stats strong { font-family: "Bebas Neue", var(--display); font-size: clamp(2.4rem, 10vw, 3.6rem); letter-spacing: .02em; }
 .stats span { color: #d3d9e4; font-size: .8rem; text-transform: uppercase; letter-spacing: .06em; margin-top: .2rem; }
 #sobre-mi .chapter { color: #dfe5ee; text-shadow: 0 1px 6px rgba(7,9,15,.8); }
+
+/* Móvil: la cinta de palabras asoma ya en la primera pantalla */
+@media (max-width: 900px) {
+  .hero { min-height: calc(100svh - 150px); padding-bottom: 1.5rem; }
+}
