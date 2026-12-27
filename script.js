@@ -126,3 +126,10 @@ document.querySelectorAll(".js-booking").forEach((form) => {
     nums.forEach((n) => nio.observe(n));
   }
 }
+
+// «Hola, soy David»: el fondo oscuro llega hasta «Mi evolución» y ahí vuelven las luces de colores
+{
+  const sec = document.getElementById("sobre-mi"), evo = sec && sec.querySelector(".evo");
+  const fit = () => { if (!sec || !evo) return; const y = evo.getBoundingClientRect().bottom - sec.getBoundingClientRect().top; sec.style.setProperty("--dark-end", Math.round(y) + "px"); };
+  fit(); addEventListener("load", fit); addEventListener("resize", fit);
+}
