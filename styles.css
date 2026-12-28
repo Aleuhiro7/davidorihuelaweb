@@ -442,10 +442,10 @@ mark, .lead em, .tagline, .pillars__num, .pay__list span b, .offer__label, .spec
 
 /* Móvil: la foto translúcida de «Hola, soy David» se ve entera, sin cortar */
 @media (max-width: 900px) {
-  #sobre-mi::before { background-image: url("david-fondo.jpg"); background-size: 130% auto; background-repeat: no-repeat; background-position: 12% calc(24% + 44px); opacity: .6; filter: none;
+  #sobre-mi::before { background-image: url("david-fondo.jpg"); background-size: 130% auto; background-repeat: no-repeat; background-position: calc(12% + 12px) calc(24% + 81px); opacity: .6; filter: none;
     background-size: 130% 123vw;
     -webkit-mask-image: radial-gradient(ellipse 50% 50% at 50% 50%, #000 55%, transparent 100%); mask-image: radial-gradient(ellipse 50% 50% at 50% 50%, #000 55%, transparent 100%);
-    -webkit-mask-size: 130% 123vw; mask-size: 130% 123vw; -webkit-mask-position: 12% calc(24% + 44px); mask-position: 12% calc(24% + 44px); -webkit-mask-repeat: no-repeat; mask-repeat: no-repeat; }
+    -webkit-mask-size: 130% 123vw; mask-size: 130% 123vw; -webkit-mask-position: calc(12% + 12px) calc(24% + 81px); mask-position: calc(12% + 12px) calc(24% + 81px); -webkit-mask-repeat: no-repeat; mask-repeat: no-repeat; }
 }
 
 /* Texto de la presentación algo más claro para que se lea bien sobre la foto */
