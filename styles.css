@@ -470,3 +470,12 @@ mark, .lead em, .tagline, .pillars__num, .pay__list span b, .offer__label, .spec
 
 /* «Hola, soy David»: solo la foto de fondo, sin la nube de colores detrás */
 #sobre-mi { --dark-end: calc(100% - 240px); background: linear-gradient(180deg, transparent 0, var(--ink) 240px, var(--ink) var(--dark-end), transparent calc(var(--dark-end) + 180px)); }
+
+/* Vídeo de la app en «Tu plan»: se reproduce solo al llegar, en silencio, con botón de sonido */
+.app-video { margin: 0 auto; width: min(100%, 380px); }
+.app-video__box { position: relative; }
+.app-video video { display: block; width: 100%; aspect-ratio: 9 / 16; border-radius: 22px; background: #000; border: 1px solid var(--line); box-shadow: 0 30px 60px -25px rgba(31,176,200,.45); }
+.app-video__sound { position: absolute; left: 50%; bottom: 16px; transform: translateX(-50%); border: 0; border-radius: 999px; padding: .6rem 1.1rem; min-height: 44px; font: 600 .9rem var(--body); color: #fff; background: rgba(7,9,15,.7); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); cursor: pointer; white-space: nowrap; }
+.app-video__sound.on { background: var(--grad); }
+.app-video figcaption { text-align: center; color: var(--muted); font-size: .9rem; margin-top: .7rem; }
+@media (min-width: 901px) { .offer .app-video { width: 360px; } }

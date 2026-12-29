@@ -133,3 +133,19 @@ document.querySelectorAll(".js-booking").forEach((form) => {
   const fit = () => { if (!sec || !evo) return; const y = evo.getBoundingClientRect().bottom - sec.getBoundingClientRect().top; sec.style.setProperty("--dark-end", Math.round(y) + "px"); };
   fit(); addEventListener("load", fit); addEventListener("resize", fit);
 }
+
+// Vídeo de la app: arranca solo (en silencio) al llegar a él y se para al salir; el botón activa el sonido
+{
+  const v = document.getElementById("app-video"), btn = document.getElementById("app-video-sound");
+  if (v) {
+    const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if ("IntersectionObserver" in window && !reduce) {
+      new IntersectionObserver((es) => es.forEach((e) => {
+        if (e.isIntersecting) v.play().catch(() => {}); else v.pause();
+      }), { threshold: 0.5 }).observe(v);
+    } else v.controls = true;
+    const paint = () => { btn.textContent = v.muted ? "🔇 Activar sonido" : "🔊 Quitar sonido"; btn.classList.toggle("on", !v.muted); btn.setAttribute("aria-label", v.muted ? "Activar sonido" : "Quitar sonido"); };
+    btn.addEventListener("click", () => { v.muted = !v.muted; if (!v.muted && v.currentTime > 1 && v.loop) v.currentTime = 0; v.play().catch(() => {}); paint(); });
+    v.addEventListener("click", () => { if (v.paused) v.play().catch(() => {}); else v.pause(); });
+  }
+}

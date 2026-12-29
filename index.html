@@ -29,7 +29,7 @@
   <meta name="application-name" content="David Orihuela">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <link rel="manifest" href="manifest.webmanifest">
-  <link rel="stylesheet" href="styles.css?v=20261228t">
+  <link rel="stylesheet" href="styles.css?v=20261229">
 </head>
 <body>
   <div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
@@ -180,6 +180,15 @@
           <h2 class="title">Un solo plan.<br><mark>Todo incluido.</mark></h2>
           <p>Sin niveles ni letra pequeña. Un único plan, adaptado a ti, con todo lo que necesitas para avanzar.</p>
         </div>
+        <figure class="app-video">
+          <div class="app-video__box">
+            <video id="app-video" muted loop playsinline preload="metadata" poster="app-video-poster.jpg">
+              <source src="app-video.mp4" type="video/mp4">
+            </video>
+            <button type="button" class="app-video__sound" id="app-video-sound" aria-label="Activar sonido">🔇 Activar sonido</button>
+          </div>
+          <figcaption>Así es la app que usarás conmigo.</figcaption>
+        </figure>
         <div class="offer__card">
           <p class="mono offer__label">Qué incluye</p>
           <ul class="offer__list">
@@ -347,6 +356,6 @@
     </div>
   </footer>
 
-  <script src="script.js?v=20261228" defer></script>
+  <script src="script.js?v=20261229" defer></script>
 </body>
 </html>
